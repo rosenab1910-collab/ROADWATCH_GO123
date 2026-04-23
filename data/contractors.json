@@ -1,0 +1,137 @@
+[
+  {
+    "name": "Shree Ganesh Infra Works Pvt. Ltd.",
+    "contact": "+91-98100-11420",
+    "email": "info@shreeganeshinfra.in",
+    "registered_state": "Rajasthan",
+    "specialization": "National highway resurfacing",
+    "active_projects": 6,
+    "rating": 4.6
+  },
+  {
+    "name": "Narmada Road Builders",
+    "contact": "+91-98250-44019",
+    "email": "projects@narmadaroad.com",
+    "registered_state": "Gujarat",
+    "specialization": "State highway rehabilitation",
+    "active_projects": 4,
+    "rating": 4.4
+  },
+  {
+    "name": "Konkan Civil Contractors",
+    "contact": "+91-98703-88112",
+    "email": "admin@konkancivil.in",
+    "registered_state": "Maharashtra",
+    "specialization": "District road widening",
+    "active_projects": 8,
+    "rating": 4.2
+  },
+  {
+    "name": "Deccan Rural Roads Co.",
+    "contact": "+91-98480-22590",
+    "email": "contact@deccanruralroads.com",
+    "registered_state": "Telangana",
+    "specialization": "Village road construction",
+    "active_projects": 5,
+    "rating": 4.1
+  },
+  {
+    "name": "Yamuna Highways Consortium",
+    "contact": "+91-97110-66431",
+    "email": "support@yamunahighways.in",
+    "registered_state": "Uttar Pradesh",
+    "specialization": "National highway maintenance",
+    "active_projects": 7,
+    "rating": 4.5
+  },
+  {
+    "name": "West Coast Infrastructure LLP",
+    "contact": "+91-98221-77008",
+    "email": "ops@westcoastinfra.in",
+    "registered_state": "Goa",
+    "specialization": "Coastal road drainage and surfacing",
+    "active_projects": 3,
+    "rating": 4.3
+  },
+  {
+    "name": "Mahanadi Road Projects",
+    "contact": "+91-99370-51029",
+    "email": "hello@mahanadiroadprojects.in",
+    "registered_state": "Odisha",
+    "specialization": "Service roads and culverts",
+    "active_projects": 5,
+    "rating": 4.0
+  },
+  {
+    "name": "Eastern Frontier Works",
+    "contact": "+91-94360-11834",
+    "email": "office@easternfrontierworks.in",
+    "registered_state": "Arunachal Pradesh",
+    "specialization": "Hill road stabilization",
+    "active_projects": 4,
+    "rating": 4.1
+  },
+  {
+    "name": "Vindhya Highway Solutions",
+    "contact": "+91-78699-55120",
+    "email": "projects@vindhyahighway.com",
+    "registered_state": "Madhya Pradesh",
+    "specialization": "State highway overlays",
+    "active_projects": 6,
+    "rating": 4.4
+  },
+  {
+    "name": "Kaveri Civil Engineers",
+    "contact": "+91-98430-77245",
+    "email": "kaveri@civilengineers.in",
+    "registered_state": "Tamil Nadu",
+    "specialization": "Urban link road upgrades",
+    "active_projects": 7,
+    "rating": 4.2
+  },
+  {
+    "name": "Coromandel Expressways Ltd.",
+    "contact": "+91-93931-00458",
+    "email": "info@coromandelexpressways.in",
+    "registered_state": "Andhra Pradesh",
+    "specialization": "Express corridor construction",
+    "active_projects": 9,
+    "rating": 4.7
+  },
+  {
+    "name": "Magadh Rural Development Co.",
+    "contact": "+91-94710-66309",
+    "email": "service@magadhrural.in",
+    "registered_state": "Bihar",
+    "specialization": "Rural connectivity roads",
+    "active_projects": 5,
+    "rating": 4.0
+  },
+  {
+    "name": "Himalaya Infra & Roadways",
+    "contact": "+91-94120-88941",
+    "email": "contact@himalayainfra.co.in",
+    "registered_state": "Uttarakhand",
+    "specialization": "Mountain highway maintenance",
+    "active_projects": 4,
+    "rating": 4.3
+  },
+  {
+    "name": "Nandi Road Constructors",
+    "contact": "+91-98860-12077",
+    "email": "nandi@roadconstructors.in",
+    "registered_state": "Karnataka",
+    "specialization": "Ring road and bypass works",
+    "active_projects": 6,
+    "rating": 4.2
+  },
+  {
+    "name": "North East Pathways",
+    "contact": "+91-87947-66012",
+    "email": "support@northeastpathways.in",
+    "registered_state": "Manipur",
+    "specialization": "Remote access road improvement",
+    "active_projects": 3,
+    "rating": 4.1
+  }
+]

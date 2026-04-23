@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoadWatch</title>
+  <meta name="description" content="RoadWatch — AI-powered road transparency and citizen engagement platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo">RW</div>
+        <span>RoadWatch</span>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#roads">Roads</a>
+        <a href="#budget">Budget</a>
+        <a href="#complaints">Complaints</a>
+        <a href="#emergency">Emergency</a>
+        <a href="#dashboard">Dashboard</a>
+      </nav>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <button class="pill glass" id="langBtn">EN</button>
+        <button class="pill glass" id="themeBtn">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-grid">
+          <div>
+            <div class="pill glass" style="display:inline-block">AI-powered road transparency platform</div>
+            <h1>See Every Road. Track Every Rupee. <span class="gradient-text">Report Every Problem.</span></h1>
+            <p class="muted">RoadWatch makes road quality, budgets, complaints, and emergency support visible to every citizen.</p>
+            <div class="stats" id="stats"></div>
+            <div class="glass search">
+              <input id="homeSearch" placeholder="Search road name or location" />
+              <button class="btn" id="searchBtn">Search</button>
+            </div>
+            <div class="actions">
+              <div class="card">🔍 <b>Search Road Info</b><div class="muted small">Find status, contractor, and history.</div></div>
+              <div class="card">💰 <b>Track Budget</b><div class="muted small">See sanctioned vs spent.</div></div>
+              <div class="card">📢 <b>Report Issue</b><div class="muted small">File a complaint in minutes.</div></div>
+              <div class="card">🚨 <b>Emergency SOS</b><div class="muted small">Locate nearby services fast.</div></div>
+            </div>
+          </div>
+          <div class="glass card">
+            <h3>How it works</h3>
+            <ol class="muted">
+              <li>Search a road or district.</li>
+              <li>Review condition and budget data.</li>
+              <li>Report issues or trigger SOS.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="ticker"><span id="tickerText">Loading recent complaints…</span></div>
+      </div>
+    </section>
+
+    <section class="page section" id="roads">
+      <h2>Road Info</h2>
+      <div class="glass search">
+        <input id="roadFilter" placeholder="Search roads…" />
+        <select id="typeFilter">
+          <option value="">All Types</option>
+          <option>NH</option>
+          <option>SH</option>
+          <option>MDR</option>
+          <option>Village</option>
+        </select>
+        <select id="stateFilter"><option value="">All States</option></select>
+        <select id="districtFilter"><option value="">All Districts</option></select>
+      </div>
+      <div class="grid" id="roadGrid"></div>
+    </section>
+
+    <section class="page section" id="budget">
+      <h2>Budget Tracker</h2>
+      <div class="stats" id="budgetStats"></div>
+      <div class="split">
+        <div class="card glass">
+          <h3>Sanctioned vs Spent</h3>
+          <div id="barChart"></div>
+        </div>
+        <div class="card glass">
+          <h3>Budget Distribution</h3>
+          <div id="pieChart"></div>
+        </div>
+      </div>
+      <div class="card glass" style="margin-top:12px">
+        <h3>Budget Table</h3>
+        <table class="table" id="budgetTable">
+          <thead>
+            <tr>
+              <th>Road</th>
+              <th>Contractor</th>
+              <th>Sanctioned</th>
+              <th>Spent</th>
+              <th>Status</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="page section" id="complaints">
+      <h2>Complaint Portal</h2>
+      <div class="split">
+        <div class="glass card">
+          <h3>File Complaint</h3>
+          <input class="field" id="complaintRoad" placeholder="Road name" />
+          <select class="field" id="complaintType">
+            <option>Pothole</option>
+            <option>Waterlogging</option>
+            <option>Poor Lighting</option>
+            <option>Missing Signage</option>
+            <option>Construction Delay</option>
+            <option>Other</option>
+          </select>
+          <textarea class="field" id="complaintDesc" rows="5" placeholder="Describe the issue"></textarea>
+          <button class="btn" id="submitComplaint">Submit</button>
+          <div id="complaintResult" class="muted small" style="margin-top:10px"></div>
+        </div>
+        <div class="glass card">
+          <h3>Status Tracker</h3>
+          <input class="field" id="trackId" placeholder="RW-2024-XXXXX" />
+          <button class="btn secondary" id="trackBtn">Track</button>
+          <div id="trackResult" class="muted small" style="margin-top:10px"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page section" id="emergency">
+      <h2>Emergency SOS</h2>
+      <div class="glass card" style="text-align:center">
+        <button class="btn danger" id="sosBtn" style="padding:18px 26px;border-radius:999px;font-size:1.2rem">SOS</button>
+        <div id="sosInfo" class="muted small" style="margin-top:12px">Tap SOS to detect location and show nearby help.</div>
+        <div class="split" style="margin-top:12px">
+          <div class="card glass"><b>108</b><div class="muted small">Ambulance</div></div>
+          <div class="card glass"><b>100</b><div class="muted small">Police</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page section" id="dashboard">
+      <h2>Admin Dashboard</h2>
+      <div class="stats" id="dashStats"></div>
+      <div class="split">
+        <div class="card glass">
+          <h3>Top Problematic Roads</h3>
+          <div id="topRoads"></div>
+        </div>
+        <div class="card glass">
+          <h3>Contractor Performance</h3>
+          <div id="contractors"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 RoadWatch. Built for transparency, accountability, and faster response.</p>
+    </footer>
+  </main>
+
+  <button class="btn fab" id="chatToggle">💬</button>
+  <div class="chat glass" id="chatBox">
+    <div class="chat-head"><b>RoadBot 🤖</b></div>
+    <div class="chat-body" id="chatMessages">
+      <div class="msg bot">How can I help with roads, budgets, complaints, or emergencies?</div>
+    </div>
+    <div class="chat-foot">
+      <input class="field" id="chatInput" placeholder="Ask RoadBot…" />
+      <button class="btn" id="chatSend">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

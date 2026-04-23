@@ -1,0 +1,246 @@
+{
+  "national": [
+    {
+      "service": "Ambulance",
+      "label": "National Ambulance Helpline",
+      "phone": "102",
+      "availability": "24x7"
+    },
+    {
+      "service": "Police",
+      "label": "National Police Emergency",
+      "phone": "100",
+      "availability": "24x7"
+    },
+    {
+      "service": "Road Accident",
+      "label": "Road Accident Emergency Helpline",
+      "phone": "1073",
+      "availability": "24x7"
+    },
+    {
+      "service": "Highway Patrol",
+      "label": "National Highway Patrol",
+      "phone": "1033",
+      "availability": "24x7"
+    },
+    {
+      "service": "Vehicle Rescue",
+      "label": "Vehicle Rescue and Tow Assistance",
+      "phone": "112",
+      "availability": "24x7"
+    }
+  ],
+  "byState": {
+    "Rajasthan": [
+      {
+        "service": "PWD Control Room",
+        "label": "Rajasthan PWD Control Room",
+        "phone": "0141-2222100",
+        "availability": "24x7"
+      },
+      {
+        "service": "Traffic Police",
+        "label": "Jaipur Traffic Control",
+        "phone": "1095",
+        "availability": "24x7"
+      }
+    ],
+    "Gujarat": [
+      {
+        "service": "Road Rescue",
+        "label": "Gujarat Road Rescue",
+        "phone": "1800-233-3111",
+        "availability": "24x7"
+      },
+      {
+        "service": "State Highway Cell",
+        "label": "Gujarat SH Cell",
+        "phone": "079-23250050",
+        "availability": "Office Hours"
+      }
+    ],
+    "Maharashtra": [
+      {
+        "service": "PWD Helpline",
+        "label": "Maharashtra PWD Helpline",
+        "phone": "1800-233-0456",
+        "availability": "24x7"
+      },
+      {
+        "service": "Traffic Police",
+        "label": "Mumbai Traffic Police",
+        "phone": "022-24937755",
+        "availability": "24x7"
+      }
+    ],
+    "Telangana": [
+      {
+        "service": "Road Maintenance",
+        "label": "Telangana Roads Department",
+        "phone": "040-27852700",
+        "availability": "Office Hours"
+      },
+      {
+        "service": "Emergency Response",
+        "label": "Telangana State Emergency",
+        "phone": "112",
+        "availability": "24x7"
+      }
+    ],
+    "Uttar Pradesh": [
+      {
+        "service": "Highway Helpline",
+        "label": "UP Highway Helpline",
+        "phone": "1800-180-4000",
+        "availability": "24x7"
+      },
+      {
+        "service": "Road Accident",
+        "label": "UP Road Accident Support",
+        "phone": "1073",
+        "availability": "24x7"
+      }
+    ],
+    "Goa": [
+      {
+        "service": "PWD Helpdesk",
+        "label": "Goa PWD Helpdesk",
+        "phone": "0832-2494200",
+        "availability": "Office Hours"
+      },
+      {
+        "service": "Tourist Police",
+        "label": "Goa Tourist Police",
+        "phone": "1096",
+        "availability": "24x7"
+      }
+    ],
+    "Odisha": [
+      {
+        "service": "State Control Room",
+        "label": "Odisha Control Room",
+        "phone": "0674-2530000",
+        "availability": "24x7"
+      },
+      {
+        "service": "Road and Building Dept.",
+        "label": "Odisha R&B Department",
+        "phone": "1800-345-6770",
+        "availability": "Office Hours"
+      }
+    ],
+    "Arunachal Pradesh": [
+      {
+        "service": "Hill Road Rescue",
+        "label": "Arunachal Hill Road Rescue",
+        "phone": "0360-2212345",
+        "availability": "24x7"
+      },
+      {
+        "service": "Disaster Response",
+        "label": "Arunachal Emergency Response",
+        "phone": "1070",
+        "availability": "24x7"
+      }
+    ],
+    "Madhya Pradesh": [
+      {
+        "service": "PWD Control",
+        "label": "MP PWD Control Room",
+        "phone": "1800-233-0077",
+        "availability": "24x7"
+      },
+      {
+        "service": "Road Safety",
+        "label": "MP Road Safety Cell",
+        "phone": "0755-2552222",
+        "availability": "Office Hours"
+      }
+    ],
+    "Tamil Nadu": [
+      {
+        "service": "Road Maintenance",
+        "label": "Tamil Nadu Road Maintenance Cell",
+        "phone": "1800-425-3111",
+        "availability": "24x7"
+      },
+      {
+        "service": "Traffic Police",
+        "label": "Chennai Traffic Police",
+        "phone": "044-28447700",
+        "availability": "24x7"
+      }
+    ],
+    "Andhra Pradesh": [
+      {
+        "service": "Highway Patrol",
+        "label": "Andhra Pradesh Highway Patrol",
+        "phone": "0866-2570000",
+        "availability": "24x7"
+      },
+      {
+        "service": "Emergency Response",
+        "label": "AP State Emergency Response",
+        "phone": "112",
+        "availability": "24x7"
+      }
+    ],
+    "Bihar": [
+      {
+        "service": "PWD Helpline",
+        "label": "Bihar PWD Helpline",
+        "phone": "1800-345-6201",
+        "availability": "Office Hours"
+      },
+      {
+        "service": "Road Accident",
+        "label": "Bihar Road Accident Helpline",
+        "phone": "1073",
+        "availability": "24x7"
+      }
+    ],
+    "Uttarakhand": [
+      {
+        "service": "Hill Route Support",
+        "label": "Uttarakhand Hill Route Support",
+        "phone": "0135-2669666",
+        "availability": "24x7"
+      },
+      {
+        "service": "Disaster Helpline",
+        "label": "Uttarakhand Disaster Helpline",
+        "phone": "1070",
+        "availability": "24x7"
+      }
+    ],
+    "Karnataka": [
+      {
+        "service": "Roads Dept.",
+        "label": "Karnataka Roads Department",
+        "phone": "080-22212345",
+        "availability": "Office Hours"
+      },
+      {
+        "service": "Traffic Control",
+        "label": "Bengaluru Traffic Control",
+        "phone": "080-22943030",
+        "availability": "24x7"
+      }
+    ],
+    "Manipur": [
+      {
+        "service": "Emergency Response",
+        "label": "Manipur Emergency Response",
+        "phone": "112",
+        "availability": "24x7"
+      },
+      {
+        "service": "Roads & Buildings",
+        "label": "Manipur Roads & Buildings",
+        "phone": "0385-2450110",
+        "availability": "Office Hours"
+      }
+    ]
+  }
+}

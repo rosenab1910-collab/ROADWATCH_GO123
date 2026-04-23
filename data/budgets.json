@@ -1,0 +1,167 @@
+[
+  {
+    "road_id": "RW-R001",
+    "road_name": "NH-48 Delhi Jaipur Corridor",
+    "state": "Rajasthan",
+    "sanctioned_amount": 185000000,
+    "spent_amount": 154800000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "PFMS + PWD Portal",
+    "last_updated": "2025-01-12"
+  },
+  {
+    "road_id": "RW-R002",
+    "road_name": "SH-1 Ahmedabad Mehsana Highway",
+    "state": "Gujarat",
+    "sanctioned_amount": 96000000,
+    "spent_amount": 90450000,
+    "financial_year": "2024-25",
+    "project_status": "Near Completion",
+    "data_source": "State Treasury + Works Register",
+    "last_updated": "2025-01-10"
+  },
+  {
+    "road_id": "RW-R003",
+    "road_name": "MDR-17 Pune Shirur Link Road",
+    "state": "Maharashtra",
+    "sanctioned_amount": 72000000,
+    "spent_amount": 68900000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "PFMS + District Works Report",
+    "last_updated": "2025-01-08"
+  },
+  {
+    "road_id": "RW-R004",
+    "road_name": "Village Road to Bhadrachalam Block",
+    "state": "Telangana",
+    "sanctioned_amount": 21500000,
+    "spent_amount": 20400000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "MPRMS + Panchayat Ledger",
+    "last_updated": "2025-01-11"
+  },
+  {
+    "road_id": "RW-R005",
+    "road_name": "NH-27 Gorakhpur Basti Stretch",
+    "state": "Uttar Pradesh",
+    "sanctioned_amount": 142000000,
+    "spent_amount": 126300000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "PFMS + NHAI Dashboard",
+    "last_updated": "2025-01-13"
+  },
+  {
+    "road_id": "RW-R006",
+    "road_name": "SH-19 Panaji Mapusa Coastal Road",
+    "state": "Goa",
+    "sanctioned_amount": 54000000,
+    "spent_amount": 49800000,
+    "financial_year": "2024-25",
+    "project_status": "Maintenance Cycle",
+    "data_source": "State Works MIS",
+    "last_updated": "2025-01-09"
+  },
+  {
+    "road_id": "RW-R007",
+    "road_name": "MDR-44 Bhubaneswar Cuttack Service Road",
+    "state": "Odisha",
+    "sanctioned_amount": 68000000,
+    "spent_amount": 65200000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "PFMS + Engineer Logbook",
+    "last_updated": "2025-01-14"
+  },
+  {
+    "road_id": "RW-R008",
+    "road_name": "Village Road to Tezu Market",
+    "state": "Arunachal Pradesh",
+    "sanctioned_amount": 19800000,
+    "spent_amount": 20150000,
+    "financial_year": "2024-25",
+    "project_status": "Audit Review",
+    "data_source": "Treasury Feed + Field Inspection",
+    "last_updated": "2025-01-07"
+  },
+  {
+    "road_id": "RW-R009",
+    "road_name": "SH-15 Indore Ujjain Bypass",
+    "state": "Madhya Pradesh",
+    "sanctioned_amount": 110000000,
+    "spent_amount": 98500000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "PFMS + State Highway Cell",
+    "last_updated": "2025-01-12"
+  },
+  {
+    "road_id": "RW-R010",
+    "road_name": "MDR-08 Coimbatore Pollachi Link",
+    "state": "Tamil Nadu",
+    "sanctioned_amount": 61000000,
+    "spent_amount": 57350000,
+    "financial_year": "2024-25",
+    "project_status": "Near Completion",
+    "data_source": "PWD Finance Module",
+    "last_updated": "2025-01-11"
+  },
+  {
+    "road_id": "RW-R011",
+    "road_name": "NH-16 Visakhapatnam Anandapuram Corridor",
+    "state": "Andhra Pradesh",
+    "sanctioned_amount": 158000000,
+    "spent_amount": 148200000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "NHAI MIS + PFMS",
+    "last_updated": "2025-01-15"
+  },
+  {
+    "road_id": "RW-R012",
+    "road_name": "Village Road to Nalanda Block HQ",
+    "state": "Bihar",
+    "sanctioned_amount": 17600000,
+    "spent_amount": 16250000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "Block Ledger + PFMS",
+    "last_updated": "2025-01-09"
+  },
+  {
+    "road_id": "RW-R013",
+    "road_name": "SH-7 Dehradun Haridwar Route",
+    "state": "Uttarakhand",
+    "sanctioned_amount": 83000000,
+    "spent_amount": 79600000,
+    "financial_year": "2024-25",
+    "project_status": "Maintenance Cycle",
+    "data_source": "State Works Portal",
+    "last_updated": "2025-01-13"
+  },
+  {
+    "road_id": "RW-R014",
+    "road_name": "MDR-55 Hubballi Dharwad Outer Ring",
+    "state": "Karnataka",
+    "sanctioned_amount": 93000000,
+    "spent_amount": 87100000,
+    "financial_year": "2024-25",
+    "project_status": "Ongoing",
+    "data_source": "PFMS + Works Measurement Book",
+    "last_updated": "2025-01-10"
+  },
+  {
+    "road_id": "RW-R015",
+    "road_name": "Village Road to Imphal West Market",
+    "state": "Manipur",
+    "sanctioned_amount": 22400000,
+    "spent_amount": 21950000,
+    "financial_year": "2024-25",
+    "project_status": "Under Review",
+    "data_source": "District Treasury + Field Audit",
+    "last_updated": "2025-01-08"
+  }
+]
