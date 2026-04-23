@@ -88,7 +88,8 @@ function getContractorForRoad(road: AnyRecord) {
   );
 }
 
-+++++++ REPLACE
+
+const TIMELINE_MARGIN = { top: 10, right: 20, bottom: 10, left: 0 };
 
 function buildTimeline(road: AnyRecord) {
   const score = Number(road.conditionScore ?? 0);
@@ -530,7 +531,7 @@ export default function RoadsPage() {
                     </div>
                     <div className="h-72">
                       <ResponsiveContainer width="100%" height="100%">
-                        <LineChart data={timelineData} margin={TIMELINE_MARGIN}>
+                        <LineChart data={timelineData} margin={{ top: 10, right: 20, bottom: 10, left: 0 }}>
                           <CartesianGrid strokeDasharray="3 3" stroke="#1f2937" />
                           <XAxis dataKey="name" stroke="#94a3b8" tickLine={false} axisLine={false} />
                           <YAxis domain={[1, 5]} stroke="#94a3b8" tickLine={false} axisLine={false} />
